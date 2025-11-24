@@ -1,0 +1,19 @@
+[
+  { "x": 0, "y": 610, "width": 150, "height": 50, "type": "platform" },
+
+  { "x": 150, "y": 610, "width": 7, "height": 45, "type": "platform" },
+  { "x": 157, "y": 605, "width": 7, "height": 40, "type": "platform" },
+  { "x": 164, "y": 600, "width": 7, "height": 35, "type": "platform" },
+  { "x": 171, "y": 595, "width": 7, "height": 30, "type": "platform" },
+  { "x": 178, "y": 590, "width": 7, "height": 25, "type": "platform" },
+  { "x": 185, "y": 585, "width": 7, "height": 20, "type": "platform" },
+  { "x": 192, "y": 580, "width": 7, "height": 15, "type": "platform" },
+  { "x": 199, "y": 575, "width": 7, "height": 10, "type": "platform" },
+  { "x": 206, "y": 570, "width": 7, "height": 5, "type": "platform" },
+  { "x": 213, "y": 565, "width": 7, "height": 5, "type": "platform" },
+
+  { "x": 220, "y": 560, "width": 1500, "height": 40, "type": "platform" },
+
+  { "x": 600, "y": 410, "type": "goblin" },
+  { "x": 800, "y": 410, "type": "mushroom" }
+]
